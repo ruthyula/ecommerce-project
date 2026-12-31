@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+
+# Production builds & compiled output
+dist/
+build/
+*.tsbuildinfo
+
+# Environment variables & secrets (keep .env.example tracked)
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# Backend local JSON persistence data
+backend/data/
+data/store.json
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Editor & IDE folders
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
