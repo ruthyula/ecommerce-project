@@ -26,6 +26,7 @@ const ECO_CATEGORIES = [
 export function HomePage({ cart, loadCart }: HomePageProps) {
   const [products, setProducts] = useState<Product[]>([]);
   const [isLoading, setIsLoading] = useState<boolean>(true);
+  const [showWakeUpBanner, setShowWakeUpBanner] = useState<boolean>(false);
   const [searchParams, setSearchParams] = useSearchParams();
 
   const search = searchParams.get('search') || '';
@@ -33,6 +34,12 @@ export function HomePage({ cart, loadCart }: HomePageProps) {
 
   useEffect(() => {
     setIsLoading(true);
+      setShowWakeUpBanner(false);
+
+       const wakeUpTimer = setTimeout(() => {
+    setShowWakeUpBanner(true);
+  }, 3000);
+
    const url = search
   ? `/api/products?search=${encodeURIComponent(search)}`
   : '/api/products';
@@ -42,8 +49,14 @@ export function HomePage({ cart, loadCart }: HomePageProps) {
         setProducts(response.data);
       })
       .finally(() => {
+         clearTimeout(wakeUpTimer);
+         setShowWakeUpBanner(false);
         setIsLoading(false);
       });
+
+      return () => {
+    clearTimeout(wakeUpTimer);
+  };
   }, [search]);
 
   const selectCategory = (newCategory: string) => {
@@ -117,6 +130,20 @@ export function HomePage({ cart, loadCart }: HomePageProps) {
             </div>
           </div>
         </section>
+
+        {/* Render Cold-Start Loading Notice */}
+        {isLoading && showWakeUpBanner && (
+          <div className="eco-wakeup-banner" role="status">
+            <span>🌱</span>
+            <div>
+              <strong>Waking up the EcoMart server...</strong>
+              <p>
+                Our free-tier backend spins down after inactivity. Initial load
+                may take up to 30 seconds—thank you for your patience!
+              </p>
+            </div>
+          </div>
+        )}
 
         {/* Product Grid or Empty State */}
         {!isLoading && filteredProducts.length === 0 ? (
