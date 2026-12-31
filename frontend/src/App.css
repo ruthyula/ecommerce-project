@@ -1,0 +1,242 @@
+:root {
+  --eco-forest-dark: #1b4332;     /* Deep forest header background */
+  --eco-forest-mid: #2d6a4f;      /* Hover states & secondary accents */
+  --eco-leaf-accent: #52b788;     /* Primary CTA buttons & highlights */
+  --eco-leaf-hover: #40916c;      /* Button hover state */
+  --eco-mint-tint: #f4f9f4;       /* Subtle page background tint */
+  --eco-amber-badge: #d97706;     
+}
+
+/* 1. Page Background */
+body {
+  background-color: var(--eco-mint-tint);
+}
+
+/* 2. Top Navigation Header (Storefront, Orders, Tracking) */
+.amazon-header {
+  background-color: var(--eco-forest-dark);
+  border-bottom: 2px solid var(--eco-forest-mid);
+}
+
+/* 3. Search Bar & Search Button */
+.search-bar:focus {
+  outline: 2px solid var(--eco-leaf-accent);
+}
+
+.search-button {
+  background-color: var(--eco-leaf-accent);
+  border-color: var(--eco-leaf-accent);
+}
+
+.search-button:hover {
+  background-color: var(--eco-leaf-hover);
+}
+
+/* Invert black search icon to white so it pops on forest green */
+.search-icon {
+  filter: brightness(0) invert(1);
+}
+
+/* 4. Cart Badge Counter */
+.cart-quantity {
+  color: #95d5b2;
+}
+
+/* 5. Primary Action Buttons ("Add to Cart", "Place your order", "Buy it again") */
+.button-primary {
+  background-color: var(--eco-forest-mid);
+  border: 1px solid var(--eco-forest-mid);
+  color: #ffffff;
+  font-weight: 500;
+}
+
+.button-primary:hover {
+  background-color: var(--eco-forest-dark);
+  border-color: var(--eco-forest-dark);
+}
+
+.button-primary:active {
+  background-color: #143326;
+}
+
+/* 6. Links & Delivery Dates */
+.link-primary {
+  color: var(--eco-forest-mid);
+}
+
+.link-primary:hover {
+  color: var(--eco-forest-dark);
+}
+
+.delivery-date {
+  color: var(--eco-forest-mid);
+}
+
+/* 7. Tracking Progress Bar */
+.progress-bar {
+  background-color: var(--eco-forest-mid);
+}
+
+.current-status {
+  color: var(--eco-forest-dark);
+  font-weight: 700;
+}
+
+.eco-brand-logo {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 22px;
+  font-weight: 700;
+  color: #ffffff;
+  text-decoration: none;
+  letter-spacing: -0.5px;
+}
+
+.checkout-header .eco-brand-logo {
+  color: var(--eco-forest-dark);
+}
+
+.eco-badge {
+  display: inline-block;
+  align-self: flex-start;
+  padding: 3px 10px;
+  margin-bottom: 6px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.2px;
+}
+
+.badge-bio {
+  background-color: #e8f5e9;
+  color: #1b5e20;
+}
+
+.badge-plastic-free {
+  background-color: #e0f2f1;
+  color: #004d40;
+}
+
+.badge-solar {
+  background-color: #fff8e1;
+  color: #b26a00;
+}
+
+.badge-organic {
+  background-color: #f1f8e9;
+  color: #33691e;
+}
+
+.badge-reusable {
+  background-color: #e3f2fd;
+  color: #0d47a1;
+}
+
+/* 9. EcoMart Custom Footer & Sustainability Pledges */
+.eco-footer {
+  margin-top: 60px;
+  background-color: var(--eco-forest-dark);
+  color: #e8f5e9;
+  font-size: 14px;
+}
+
+.eco-back-to-top {
+  width: 100%;
+  padding: 14px;
+  background-color: var(--eco-forest-mid);
+  color: #ffffff;
+  border: none;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.eco-back-to-top:hover {
+  background-color: #387d5f;
+}
+
+.eco-footer-pledges {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 24px;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 36px 24px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.pledge-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.pledge-icon {
+  font-size: 24px;
+  line-height: 1.2;
+}
+
+.pledge-item strong {
+  display: block;
+  color: #ffffff;
+  margin-bottom: 4px;
+  font-size: 15px;
+}
+
+.pledge-item p {
+  margin: 0;
+  color: #b7e4c7;
+  line-height: 1.4;
+  font-size: 13px;
+}
+
+.eco-footer-links {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 32px;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 36px 24px;
+}
+
+.footer-col h4 {
+  color: #ffffff;
+  margin: 0 0 12px 0;
+  font-size: 15px;
+}
+
+.footer-col a {
+  display: block;
+  color: #b7e4c7;
+  text-decoration: none;
+  margin-bottom: 8px;
+  transition: color 0.15s ease;
+}
+
+.footer-col a:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+.mission-note {
+  margin: 0;
+  color: #b7e4c7;
+  line-height: 1.5;
+  font-size: 13px;
+}
+
+.eco-footer-bottom {
+  background-color: #122e22;
+  padding: 18px 24px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  font-size: 13px;
+  color: #95d5b2;
+}
+
+
