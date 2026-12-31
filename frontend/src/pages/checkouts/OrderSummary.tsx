@@ -20,19 +20,15 @@ export function OrderSummary({
       <div className="order-summary">
         <div
           className="empty-cart-container"
-          style={{
-            padding: "24px",
-            border: "1px solid rgb(222, 222, 222)",
-            borderRadius: "4px",
-          }}
+          
         >
-          <p style={{ marginBottom: "14px", fontSize: "16px" }}>
+          <p >
             Your cart is empty.
           </p>
           <Link to="/">
             <button
               className="button-primary"
-              style={{ padding: "10px 18px", borderRadius: "6px" }}
+              
             >
               View products
             </button>

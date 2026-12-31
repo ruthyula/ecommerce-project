@@ -133,6 +133,52 @@ body {
   color: #0d47a1;
 }
 
+/* Empty States & 404 Page */
+.empty-state-box {
+  padding: 28px 24px;
+  background-color: #ffffff;
+  border: 1px solid #d8e5dc;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.empty-state-box p {
+  font-size: 17px;
+  margin: 0 0 16px;
+}
+
+.empty-state-button {
+  padding: 10px 20px;
+  border-radius: 20px;
+}
+
+.not-found-page {
+  max-width: 600px;
+  margin: 120px auto 0;
+  padding: 0 20px;
+  text-align: center;
+}
+
+.not-found-page h1 {
+  font-size: 52px;
+  color: var(--eco-forest-dark);
+  margin-bottom: 12px;
+}
+
+.not-found-page p {
+  font-size: 18px;
+  color: #555;
+  margin-bottom: 24px;
+}
+
+.quantity-textbox {
+  width: 52px;
+  padding: 2px 6px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+
 /* 9. EcoMart Custom Footer & Sustainability Pledges */
 .eco-footer {
   margin-top: 60px;

@@ -90,7 +90,7 @@ export function CartItemDetails({
                   type="number"
                   min={1}
                   className="quantity-textbox"
-                  style={{ width: "50px" }}
+                  
                   value={quantity}
                   onChange={handleQuantityChange}
                   onKeyDown={handleQuantityKeyDown}

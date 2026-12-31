@@ -149,15 +149,15 @@ export function HomePage({ cart, loadCart }: HomePageProps) {
         {!isLoading && filteredProducts.length === 0 ? (
           <div
             className="empty-search-results"
-            style={{ textAlign: 'center', padding: '48px 16px' }}
+          
           >
-            <p style={{ fontSize: '18px', marginBottom: '16px' }}>
+            <p>
               No eco products matched your current filter
               {search ? ` ("${search}")` : ''}.
             </p>
             <button
               className="button-primary"
-              style={{ padding: '10px 18px', borderRadius: '20px' }}
+              
               onClick={clearFilters}
             >
               Reset filters

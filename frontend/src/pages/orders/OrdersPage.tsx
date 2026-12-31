@@ -47,19 +47,14 @@ export function OrdersPage({ cart, loadCart }: OrdersPageProps) {
         {!isLoading && orders.length === 0 ? (
           <div
             className="empty-orders-container"
-            style={{
-              padding: '24px',
-              border: '1px solid rgb(222, 222, 222)',
-              borderRadius: '4px',
-            }}
+            
           >
-            <p style={{ marginBottom: '14px', fontSize: '16px' }}>
+            <p>
               You haven&apos;t placed any orders yet.
             </p>
             <Link to="/">
               <button
                 className="button-primary"
-                style={{ padding: '10px 18px', borderRadius: '6px' }}
               >
                 Start shopping
               </button>

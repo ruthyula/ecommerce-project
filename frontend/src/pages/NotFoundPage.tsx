@@ -16,21 +16,16 @@ export function NotFoundPage({ cart }: NotFoundPageProps) {
 
       <div
         className="not-found-page"
-        style={{
-          maxWidth: '600px',
-          margin: '120px auto 0',
-          padding: '0 20px',
-          textAlign: 'center',
-        }}
+        
       >
-        <h1 style={{ fontSize: '48px', marginBottom: '12px' }}>404</h1>
-        <p style={{ fontSize: '18px', marginBottom: '24px', color: '#555' }}>
+        <h1 >404</h1>
+        <p >
           Sorry, the page you are looking for does not exist.
         </p>
         <Link to="/">
           <button
             className="button-primary"
-            style={{ padding: '10px 20px', borderRadius: '6px' }}
+           
           >
             Back to Home
           </button>
