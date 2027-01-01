@@ -42,6 +42,7 @@ Testing & Deployment
 ecommerce-project/
 ├── frontend/                   # React + Vite + TypeScript client
 │   ├── public/images/          # Product photos, icons, and rating assets
+    ├── screenshots/            # Store front view screenshots
 │   └── src/
 │	│	├── api/ 				# Centralised Axios instanc(client.ts)
 │   │   ├── components/         # Reusable Header and Footer components
