@@ -12,11 +12,7 @@ body {
   background-color: var(--eco-mint-tint);
 }
 
-/* 2. Top Navigation Header (Storefront, Orders, Tracking) */
-.amazon-header {
-  background-color: var(--eco-forest-dark);
-  border-bottom: 2px solid var(--eco-forest-mid);
-}
+
 
 /* 3. Search Bar & Search Button */
 .search-bar:focus {

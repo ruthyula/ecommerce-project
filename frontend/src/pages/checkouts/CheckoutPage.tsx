@@ -1,3 +1,4 @@
+import '../../App.css';
 import { Link } from "react-router";
 import { apiClient } from '../../api/client';
 
@@ -50,15 +51,11 @@ useEffect(() => {
       <title>Checkout</title>
       <div className="checkout-header">
         <div className="header-content">
-          <div className="checkout-header-left-section">
-            <Link to="/">
-              <img className="logo" src="images/logo.png" alt="Logo" />
-              <img
-                className="mobile-logo"
-                src="images/mobile-logo.png"
-                alt="Mobile Logo"
-              />
-            </Link>
+           <div className="checkout-header-left-section">
+          <Link to="/" className="eco-brand-logo">
+            <span>🌿</span>
+           <span>EcoMart</span>
+          </Link>
           </div>
 
           <div className="checkout-header-middle-section">

@@ -24,7 +24,7 @@
 }
 
 .product-container:hover {
-  transform: translateY(-3px);
+  
   box-shadow: 0 8px 20px rgba(27, 67, 50, 0.08);
 }
 /* src/pages/HomePage.css */

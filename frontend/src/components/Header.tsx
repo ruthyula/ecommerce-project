@@ -1,6 +1,7 @@
 // src/components/Header.tsx
 import { useState, useEffect, type ChangeEvent, type KeyboardEvent } from 'react';
 import { Link, useNavigate, useSearchParams } from 'react-router';
+import '../App.css';
 import './header.css';
 import { type CartItem } from '../types/ecommerce';
 
@@ -43,17 +44,13 @@ export function Header({ cart }: HeaderProps) {
   };
 
   return (
-    <div className="header">
-      <div className="left-section">
-        <Link to="/" className="header-link">
-          <img className="logo" src="/images/logo-white.png" alt="Logo" />
-          <img
-            className="mobile-logo"
-            src="/images/mobile-logo-white.png"
-            alt="Mobile Logo"
-          />
-        </Link>
-      </div>
+     <div className="header">
+          <div className="left-section">
+      <Link to="/" className="header-link eco-brand-logo">
+        <span>🌿</span>
+        <span>EcoMart</span>
+      </Link>
+    </div>
 
       <div className="middle-section">
         <input
